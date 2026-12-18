@@ -61,21 +61,21 @@ export function LoginForm({ onLogin, onSwitchToSignup, customUsers = [] }: Login
         <div className="grid grid-cols-3 h-full">
           <div className="relative">
             <ImageWithFallback
-              src="https://images.unsplash.com/photo-1617628137212-43f5d26d2bf1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0cmFmZmljJTIwbGlnaHRzJTIwY2l0eXxlbnwxfHx8fDE3NTg2MDY2NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              src="https://images.unsplash.com/photo-1617628137212-43f5d26d2bf1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0cmFmZmljJTIwbGlnaHRzJTIwY2l0eXxlbnwxfHx8fDE3NTg2MDY2NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
               alt="Traffic lights"
               className="w-full h-full object-cover"
             />
           </div>
           <div className="relative">
             <ImageWithFallback
-              src="https://images.unsplash.com/photo-1563612362-2964286813ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxidXN5JTIwcm9hZCUyMGludGVyc2VjdGlvbnxlbnwxfHx8fDE3NTg2MDY2NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              src="https://images.unsplash.com/photo-1563612362-2964286813ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxidXN5JTIwcm9hZCUyMGludGVyc2VjdGlvbnxlbnwxfHx8fDE3NTg2MDY2NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
               alt="Busy intersection"
               className="w-full h-full object-cover"
             />
           </div>
           <div className="relative">
             <ImageWithFallback
-              src="https://images.unsplash.com/photo-1741528803987-617d582b0329?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2xsZWdlJTIwY2FtcHVzJTIwc3R1ZGVudHMlMjB3YWxraW5nfGVufDF8fHx8MTc1ODYwMjYwNHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              src="https://images.unsplash.com/photo-1741528803987-617d582b0329?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2xsZWdlJTIwY2FtcHVzJTIwc3R1ZGVudHMlMjB3YWxraW5nfGVufDF8fHx8MTc1ODYwMjYwNHww&ixlib=rb-4.1.0&q=80&w=1080"
               alt="College campus"
               className="w-full h-full object-cover"
             />

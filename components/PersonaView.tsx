@@ -55,21 +55,21 @@ export function PersonaView({ persona, onLogout, savedRoutes, onRouteSave }: Per
           primary: "from-emerald-600 to-teal-600",
           accent: "emerald",
           icon: <Navigation className="w-6 h-6" />,
-          bgImage: "https://images.unsplash.com/photo-1709996916514-efa2f9f5d21e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjaXR5JTIwYnVzJTIwc3RvcCUyMG5pZ2h0fGVufDF8fHx8MTc1ODYwNzAwN3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+          bgImage: "https://images.unsplash.com/photo-1709996916514-efa2f9f5d21e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjaXR5JTIwYnVzJTIwc3RvcCUyMG5pZ2h0fGVufDF8fHx8MTc1ODYwNzAwN3ww&ixlib=rb-4.1.0&q=80&w=1080"
         };
       case "Khaleel Yogi":
         return {
           primary: "from-blue-600 to-cyan-600",
           accent: "blue",
           icon: <Car className="w-6 h-6" />,
-          bgImage: "https://images.unsplash.com/photo-1752959828455-7bdeb06198b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzbWFydCUyMGNhciUyMGRhc2hib2FyZCUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzU4NjA3MDEwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+          bgImage: "https://images.unsplash.com/photo-1752959828455-7bdeb06198b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzbWFydCUyMGNhciUyMGRhc2hib2FyZCUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzU4NjA3MDEwfDA&ixlib=rb-4.1.0&q=80&w=1080"
         };
       case "Mathew Patil":
         return {
           primary: "from-orange-600 to-amber-600",
           accent: "orange",
           icon: <DollarSign className="w-6 h-6" />,
-          bgImage: "https://images.unsplash.com/photo-1671834214729-0bc0561ec4f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoaWdod2F5JTIwdHJhZmZpYyUyMG5pZ2h0fGVufDF8fHx8MTc1ODYwNzAwNHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+          bgImage: "https://images.unsplash.com/photo-1671834214729-0bc0561ec4f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoaWdod2F5JTIwdHJhZmZpYyUyMG5pZ2h0fGVufDF8fHx8MTc1ODYwNzAwNHww&ixlib=rb-4.1.0&q=80&w=1080"
         };
       default:
         return {
